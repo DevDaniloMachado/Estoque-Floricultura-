@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "createdAt": "2026-05-26T00:00:00.000Z",
+    "version": 1
+  },
+  "settings": {
+    "storeName": "Floricultura Jardim Local",
+    "theme": "light",
+    "lowStockOnlyCritical": false
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrador",
+      "username": "admin",
+      "password": "admin123",
+      "role": "Administrador"
+    }
+  ],
+  "categories": [
+    "Plantas",
+    "Cachepôs",
+    "Cestas",
+    "Flores de corte",
+    "Papéis para embalagem",
+    "Sacos para embalagem",
+    "Pelúcias",
+    "Chocolates",
+    "Biscoitos",
+    "Bebidas",
+    "Itens diversos"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Rosa vermelha importada",
+      "category": "Flores de corte",
+      "sku": "FLR-ROSA-VM",
+      "description": "Haste unitária para buquês e arranjos.",
+      "stock": 80,
+      "unit": "unidade",
+      "costPrice": 4.5,
+      "salePrice": 8,
+      "supplier": "Flores Vale Verde",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 20,
+      "location": "Câmara fria A"
+    },
+    {
+      "id": 2,
+      "name": "Gérbera sortida",
+      "category": "Flores de corte",
+      "sku": "FLR-GERB-SORT",
+      "description": "Haste avulsa em cores variadas.",
+      "stock": 45,
+      "unit": "unidade",
+      "costPrice": 3.2,
+      "salePrice": 6.5,
+      "supplier": "Flores Vale Verde",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 15,
+      "location": "Câmara fria B"
+    },
+    {
+      "id": 3,
+      "name": "Papel kraft decorado",
+      "category": "Papéis para embalagem",
+      "sku": "EMB-KRAFT-DEC",
+      "description": "Folha para embalagem de buquês.",
+      "stock": 120,
+      "unit": "folha",
+      "costPrice": 1.1,
+      "salePrice": 2.5,
+      "supplier": "Embalagens Aurora",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 30,
+      "location": "Prateleira 2"
+    },
+    {
+      "id": 4,
+      "name": "Fita de cetim rosa",
+      "category": "Itens diversos",
+      "sku": "FIT-CET-ROSA",
+      "description": "Rolo de fita para acabamento.",
+      "stock": 12,
+      "unit": "rolo",
+      "costPrice": 9.9,
+      "salePrice": 15,
+      "supplier": "Embalagens Aurora",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 5,
+      "location": "Gaveta 1"
+    },
+    {
+      "id": 5,
+      "name": "Cachepô cerâmica branco P",
+      "category": "Cachepôs",
+      "sku": "CACH-CER-BR-P",
+      "description": "Cachepô pequeno para plantas.",
+      "stock": 18,
+      "unit": "unidade",
+      "costPrice": 14,
+      "salePrice": 29.9,
+      "supplier": "Decor Flores",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 6,
+      "location": "Estante C"
+    },
+    {
+      "id": 6,
+      "name": "Orquídea phalaenopsis",
+      "category": "Plantas",
+      "sku": "PLA-ORQ-PHAL",
+      "description": "Planta natural em vaso de produção.",
+      "stock": 10,
+      "unit": "unidade",
+      "costPrice": 38,
+      "salePrice": 79.9,
+      "supplier": "Viveiro Primavera",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 4,
+      "location": "Bancada plantas"
+    },
+    {
+      "id": 7,
+      "name": "Cesta vime média",
+      "category": "Cestas",
+      "sku": "CES-VIME-M",
+      "description": "Cesta para kits de presente.",
+      "stock": 16,
+      "unit": "unidade",
+      "costPrice": 18,
+      "salePrice": 35,
+      "supplier": "Cestas Brasil",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 5,
+      "location": "Mezanino"
+    },
+    {
+      "id": 8,
+      "name": "Chocolate artesanal 90g",
+      "category": "Chocolates",
+      "sku": "CHO-ART-90",
+      "description": "Chocolate para cestas personalizadas.",
+      "stock": 30,
+      "unit": "unidade",
+      "costPrice": 8,
+      "salePrice": 16,
+      "supplier": "Doces da Serra",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 10,
+      "location": "Armário seco"
+    },
+    {
+      "id": 9,
+      "name": "Biscoito amanteigado lata",
+      "category": "Biscoitos",
+      "sku": "BIS-AMA-LATA",
+      "description": "Lata de biscoitos para presentes.",
+      "stock": 14,
+      "unit": "unidade",
+      "costPrice": 12,
+      "salePrice": 24,
+      "supplier": "Doces da Serra",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 5,
+      "location": "Armário seco"
+    },
+    {
+      "id": 10,
+      "name": "Pelúcia urso pequeno",
+      "category": "Pelúcias",
+      "sku": "PEL-URSO-P",
+      "description": "Ursinho para cestas e kits.",
+      "stock": 9,
+      "unit": "unidade",
+      "costPrice": 16,
+      "salePrice": 34.9,
+      "supplier": "Presentes Mimi",
+      "createdAt": "2026-05-26",
+      "photo": "",
+      "minStock": 3,
+      "location": "Vitrine lateral"
+    }
+  ],
+  "composites": [
+    {
+      "id": 1,
+      "name": "Buquê Encanto Vermelho",
+      "type": "Buquê",
+      "description": "Buquê com rosas vermelhas, embalagem kraft e acabamento em cetim.",
+      "sku": "COMP-BUQ-ENC-VM",
+      "salePrice": 129.9,
+      "createdAt": "2026-05-26",
+      "items": [
+        {
+          "productId": 1,
+          "quantity": 12
+        },
+        {
+          "productId": 3,
+          "quantity": 3
+        },
+        {
+          "productId": 4,
+          "quantity": 0.15
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Cesta Carinho Doce",
+      "type": "Cesta personalizada",
+      "description": "Cesta com chocolate, biscoito e pelúcia.",
+      "sku": "COMP-CES-CAR-DOCE",
+      "salePrice": 149.9,
+      "createdAt": "2026-05-26",
+      "items": [
+        {
+          "productId": 7,
+          "quantity": 1
+        },
+        {
+          "productId": 8,
+          "quantity": 2
+        },
+        {
+          "productId": 9,
+          "quantity": 1
+        },
+        {
+          "productId": 10,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Orquídea Pronta para Presente",
+      "type": "Planta + cachepô + embalagem",
+      "description": "Orquídea com cachepô cerâmico e embalagem.",
+      "sku": "COMP-ORQ-PRES",
+      "salePrice": 119.9,
+      "createdAt": "2026-05-26",
+      "items": [
+        {
+          "productId": 6,
+          "quantity": 1
+        },
+        {
+          "productId": 5,
+          "quantity": 1
+        },
+        {
+          "productId": 3,
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "suppliers": [
+    {
+      "id": 1,
+      "name": "Flores Vale Verde",
+      "phone": "(11) 99999-1000",
+      "email": "vendas@valeverde.local",
+      "notes": "Fornecedor de flores de corte."
+    },
+    {
+      "id": 2,
+      "name": "Embalagens Aurora",
+      "phone": "(11) 98888-2000",
+      "email": "contato@aurora.local",
+      "notes": "Papéis, sacos e fitas."
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Cliente balcão",
+      "phone": "",
+      "email": "",
+      "notes": "Venda sem cadastro detalhado."
+    }
+  ],
+  "stockMovements": [],
+  "sales": [],
+  "sequences": {
+    "products": 11,
+    "composites": 4,
+    "suppliers": 3,
+    "customers": 2,
+    "stockMovements": 1,
+    "sales": 1
+  }
+}

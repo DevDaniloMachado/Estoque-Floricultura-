@@ -1,0 +1,19 @@
+{
+  "name": "estoque-floricultura",
+  "version": "1.0.0",
+  "description": "ERP local/offline para controle de estoque de floricultura.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "seed": "node backend/server.js --seed-only"
+  },
+  "keywords": [
+    "floricultura",
+    "estoque",
+    "erp",
+    "offline"
+  ],
+  "author": "",
+  "license": "MIT"
+}
